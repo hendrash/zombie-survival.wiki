@@ -3,6 +3,8 @@
 - Resources (TODO) 
 
 ### Deliverables ###
+- Prospectus (TODO)
+- Feasibility Study (TODO)
 
 ### Journals ###
 - [Blake Lapum](https://github.com/hendrash/zombie-survival/wiki/Blake-Lapum-Journal)
