@@ -3,4 +3,4 @@
 ### Deliverables ###
 
 ### Journals ###
-- [Blake Lapum](
+- [Blake Lapum](https://github.com/hendrash/zombie-survival/wiki/Blake-Lapum-Journal)
