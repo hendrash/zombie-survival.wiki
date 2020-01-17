@@ -3,7 +3,7 @@
 - Resources (TODO) 
 
 ### Deliverables ###
-- Prospectus (TODO)
+- [Prospectus](https://github.com/hendrash/zombie-survival/wiki/Prospectus)
 - Feasibility Study (TODO)
 
 ### Journals ###
