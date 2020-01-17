@@ -18,7 +18,7 @@ With game development growing at an exponential rate, developing a game using th
 
 Our primary goal is to create a realistic 3D zombie survival game. Because of the group size, our main focus is developing a basic game game where the player is to survive in an open world, using the weapon(s) and materials they acquire along the way. Stretch goals include a health system, appending user data and scores to a back-end database (Firebase or Azure), and creating higher graphic quality with an aptitude of diversity. 
  
-## Description of Intended Features/Backlog
+### Description of Intended Features/Backlog
 1. Adjust lighting
 
 2. Create background and game edges (barriers, out of bounds)
@@ -41,7 +41,7 @@ Our primary goal is to create a realistic 3D zombie survival game. Because of th
 
 >*Note: Game logic will be developed throughout each step*
 
-## Anticipated Tooling
+### Anticipated Tooling
 - Unreal Game to develop the game graphics
 
 - Blender to build and customize assets and meshes
