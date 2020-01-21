@@ -14,6 +14,7 @@ created and began prospectus report
 Met with Blake and discussed the project in depth and trouble shoot multiple problems 
 
 ### 1/20/2020 (6 hours)
-Researched, set up and tested a Git Server. Set up an extra lab top as a Get Server  
+GitHub is not big enough for the amount of storage we need. So I researched a solution and found that I can 
+implement a git server. After that I had to researched, set up and tested the Git Server. I set up an extra laptop as a Get Server  
 
 # Total 16 Hours
