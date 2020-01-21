@@ -16,4 +16,4 @@ Met with Blake and discussed the project in depth and trouble shoot multiple pro
 ### 1/20/2020 (6 hours)
 Researched, set up and tested a Git Server. Set up an extra lab top as a Get Server  
 
-# Total 12 Hours
+# Total 16 Hours
