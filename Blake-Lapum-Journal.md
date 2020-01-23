@@ -15,4 +15,9 @@ Added my portions to the prospectus report (was initially a Google Doc), and edi
 ### 1/16/2019 (1.0 Hours) ###
 Polished and finish the prospectus report. 
 
-## **Total: 9.5 Hours**
+
+### 1/17/2019 (2.5 Hours) ###
+Researched and worked through a tutorial on connecting C++ code to Unreal objects.
+
+
+## **Total: 12.0 Hours**
