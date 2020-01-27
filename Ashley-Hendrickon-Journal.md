@@ -17,4 +17,10 @@ Met with Blake and discussed the project in depth and trouble shoot multiple pro
 GitHub is not big enough for the amount of storage we need. So I researched a solution and found that I can 
 implement a git server. After that I had to researched, set up and tested the Git Server. I set up an extra laptop as a Get Server  
 
-# Total 16 Hours
+#### 1/24/2020 (2 hours)
+Editing and adding color to the landscape. Unfortunately I delete the branch due to a error with the log file losing everything  
+
+#### 1/27/2020 (2 hours)
+Debugging web server and debugging openssh-server. ssh is saying port 20 is closed 
+
+# Total 20 Hours
