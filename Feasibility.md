@@ -17,3 +17,6 @@ As stated earlier, creating and interfacing a back-end real-time database via Fi
 ## Code Repository Organization ##
 The code repository has been the primary issue we have been facing thus far. Unreal projects can get very large very quickly, which is a problem for GitHub's storage. GitHub allows 1GB of storage per repository for free, and the base project we pushed (with a generated .gitignore) was upward to about 750MB. Because we could quickly see the storage becoming an issue, we decided to set up a Git server on a local machine that is constantly connected to LAN via Ethernet connection. The custom Git server will allow the repository to grow as large as needed, resolving the storage issue. The current architecture we have is as follows: custom Git server for code, asset, general project commits and pushing, and the public GitHub page for the Wiki pages, and any other documents. 
 
+The architecture of our Git server with the Unreal project is pictured below. [[TODO: FINISH THIS SECTION]]
+
+## Database (Stretch Goal) ##
