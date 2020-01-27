@@ -1,19 +1,19 @@
-### 1/9/2020 (0.5 hours)
+#### 1/9/2020 (0.5 hours)
 Started meeting and set up
 
-### 1/9/2020 (2 hours)
+#### 1/9/2020 (2 hours)
 Going through tutorials and practicing unreal and setting up a base project
 
-### 1/12/2020 (3 hours)
+#### 1/12/2020 (3 hours)
 Going through tutorials setting up lighting a background 
 
-### 1/13/2020 (1.5 hours)
+#### 1/13/2020 (1.5 hours)
 created and began prospectus report 
 
-### 1/16/2020 (3 hours)
+#### 1/16/2020 (3 hours)
 Met with Blake and discussed the project in depth and trouble shoot multiple problems 
 
-### 1/20/2020 (6 hours)
+#### 1/20/2020 (6 hours)
 GitHub is not big enough for the amount of storage we need. So I researched a solution and found that I can 
 implement a git server. After that I had to researched, set up and tested the Git Server. I set up an extra laptop as a Get Server  
 
