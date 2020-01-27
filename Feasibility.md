@@ -17,12 +17,12 @@ As stated earlier, creating and interfacing a back-end real-time database via Fi
 ## Code Repository Organization ##
 The code repository has been the primary issue we have been facing thus far. Unreal projects can get very large very quickly, which is a problem for GitHub's storage. GitHub allows 1GB of storage per repository for free, and the base project we pushed (with a generated .gitignore) was upward to about 750MB. Because we could quickly see the storage becoming an issue, we decided to set up a Git server on a local machine that is constantly connected to LAN via Ethernet connection. The custom Git server will allow the repository to grow as large as needed, resolving the storage issue. The current architecture we have is as follows: custom Git server for code, asset, general project commits and pushing, and the public GitHub page for the Wiki pages, and any other documents. 
 
-The architecture of our Git server with the Unreal project is pictured below. [[TODO: FINISH THIS SECTION]]
+The architecture of our Git server with the Unreal project is pictured below. [[TODO: FINISH THIS SECTION, USE SCREENSHOT]]
 
 ## Database (Stretch Goal) ##
 Team Zombie will implement the Firebase C++ API, using the Realtime Database with RESTful HTTP requests to POST and GET database objects. The database will primarily store user data (games played, time playing, kills, other game statistics), and global high scores. The schema will include two tables, one for the users, and one for high scores. If time allows, we will also implement Firebase authentication, for secure user login and data storage. The requests will look something along the lines of below:
 
-Append Data:
+Append Data to some JSON object:
 * `CkJsonObject object;`
 * `object.AppendString("username", playerName);` 
 * `object.AppendInt("games-played", numGamesPlayed);` 
@@ -30,15 +30,33 @@ Append Data:
 * `object.AppendInt("zombies-killed",zombiesKilled);` 
 * `object.AppendInt("player-rank", playerRank);` 
 
-POST:
+POST JSON:
 * `const char *jsonResponse = rest.fullRequestString("POST","/path/object.json",object.emit());` 
 
-Append Data: 
+Append Data to some JSON Object: 
 * `CkJsonObject object;`
 * `object.AppendString("username", playerName);`
 * `object.AppendInt("high-score", highScore);`
 
-POST:
+POST JSON:
 * `const char *jsonResponse = rest.fullRequestString("POST","/path/object.json",object.emit());` 
 
 ## System Organization ##
+The system organization will be straight forward, as our game is all integrated through the unreal engine. There will be C++ classes that extend Unreal objects. The game will communicate with the Firebase API at several points during the program; when a user logs in, after a user plays a game, and when a user views high scores. 
+
+The Firebase API requests will utilize RESTful API practices.
+[[TODO: ADD WIREFRAME SCHEME FOR SYSTEM]]
+
+## Development ##
+The development will be completed in both the Unreal Engine IDE and Visual Studio. The Unreal Engine IDE will allow for the team to visually place, set, and customize assets and attributes on the map. Visual Studio will be used to create C++ classes that aid in customization of the game itself and develop game logic. The Firebase Database will be hosted through the Firebase online console, where rules and functions can be instantiated, and data can be viewed. The game will be tested and played through the Unreal Engine IDE throughout the development of the project and the Firebase database connection will be tested via the Firebase Console. 
+
+## Non-Trivial Requirements ##
+### Git Repository ###
+
+
+### Unreal ###
+
+
+### Database ###
+
+## Non-Trivial User Interface ##
