@@ -4,7 +4,7 @@
 
 ### Deliverables ###
 - [Prospectus](https://github.com/hendrash/zombie-survival/wiki/Prospectus)
-- Feasibility Study (TODO)
+- [Feasibility Study](https://github.com/hendrash/zombie-survival/wiki/Feasibility)
 
 ### Journals ###
 - [Blake Lapum](https://github.com/hendrash/zombie-survival/wiki/Blake-Lapum-Journal)
