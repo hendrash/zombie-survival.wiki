@@ -10,3 +10,4 @@ The primary asset definition will be done via Blueprint; Unreal Engine's user in
 C++ will also be used to connect to a Firebase database, in the case we are able to implement the stretch goal. 
 
 ## Frameworks, Libraries, and API's ##
+The Unreal Engine and the C++ Unreal API are the two primary technologies our team will be using. The Unreal Engine has an extensive and responsive User Interface for compiling and designing your game in real-time. There is a multitude of classes that can be extended with the Unreal C++ API. 
