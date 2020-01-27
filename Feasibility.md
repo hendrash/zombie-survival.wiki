@@ -52,11 +52,13 @@ The development will be completed in both the Unreal Engine IDE and Visual Studi
 
 ## Non-Trivial Requirements ##
 ### Git Repository ###
+The largest non-trivial requirement so far is the GitHub repository. As mentioned earlier, the repository is growing very quickly as assets and other project files are added. Our solution as of now is to host our own Git server via an old laptop Ashley has that can be run 24/7 and connected to the internet via Ethernet connection. While this is sustainable for now, we are quickly realizing the slow speed of the server, and connection issues with being constantly running with several people accessing the machine remotely. 
 
-
-### Unreal ###
-
+A potential solution is to host our Git repository via Google Drive. This will require a local install on each machine of Google Drive Desktop, and some configuration, but could improve both speed and usability. 
+>Note: Regardless of how the repository is hosted, a UI can be seen for log history. When in the project directory, run `gitk` to display a nice UI popup of the repository. 
 
 ### Database ###
+The database could potentially be non-trivial. Because the Unreal project does not give a `Main` program driver, the placement of the database reference will have to be thought out. As of now, the plan is to instantiate the database via a class tied to a "Start" screen. The connection will be referenced through various classes and portions throughout the C++ code. For example, once instantiated, the user will be validated; when the game ends, the user / game data will be POSTed, and when a high-score page is selected, the score data will be retrieved and displayed. 
 
 ## Non-Trivial User Interface ##
+### Unreal ###
