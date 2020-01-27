@@ -20,3 +20,25 @@ The code repository has been the primary issue we have been facing thus far. Unr
 The architecture of our Git server with the Unreal project is pictured below. [[TODO: FINISH THIS SECTION]]
 
 ## Database (Stretch Goal) ##
+Team Zombie will implement the Firebase C++ API, using the Realtime Database with RESTful HTTP requests to POST and GET database objects. The database will primarily store user data (games played, time playing, kills, other game statistics), and global high scores. The schema will include two tables, one for the users, and one for high scores. If time allows, we will also implement Firebase authentication, for secure user login and data storage. The requests will look something along the lines of below:
+
+Append Data:
+* `CkJsonObject object;`
+* `object.AppendString("username", playerName);` 
+* `object.AppendInt("games-played", numGamesPlayed);` 
+* `object.AppendInt("hours-played", hoursPlayed);` 
+* `object.AppendInt("zombies-killed",zombiesKilled);` 
+* `object.AppendInt("player-rank", playerRank);` 
+
+POST:
+* `const char *jsonResponse = rest.fullRequestString("POST","/path/object.json",object.emit());` 
+
+Append Data: 
+* `CkJsonObject object;`
+* `object.AppendString("username", playerName);`
+* `object.AppendInt("high-score", highScore);`
+
+POST:
+* `const char *jsonResponse = rest.fullRequestString("POST","/path/object.json",object.emit());` 
+
+## System Organization ##
