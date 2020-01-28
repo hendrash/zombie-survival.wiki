@@ -60,5 +60,23 @@ A potential solution is to host our Git repository via Google Drive. This will r
 ### Database ###
 The database could potentially be non-trivial. Because the Unreal project does not give a `Main` program driver, the placement of the database reference will have to be thought out. As of now, the plan is to instantiate the database via a class tied to a "Start" screen. The connection will be referenced through various classes and portions throughout the C++ code. For example, once instantiated, the user will be validated; when the game ends, the user / game data will be POSTed, and when a high-score page is selected, the score data will be retrieved and displayed. 
 
-## Non-Trivial User Interface ##
-### Unreal ###
+## Wireframes ##
+[[TODO : add screenshots]]
+
+## Division of Labor ##
+Both members of the team will be responsible for game design and game logic. Player, enemy, and other asset logic will be split up throughout the project. However, roles will be _roughly_ split up according to the following:
+
+**Blake Lapum**: Focus on character and game logic through C++ classes for camera affect, health system, player operations. Blake will also focus on the database connection and REST API requests, start screen, and high scores page.
+
+**Ashley Hendrickon**: Landscape and primary design, lighting, landscape. Ashley will also focus on asset imports, controls, and enemy players. 
+
+## Work Policies ##
+The git repository will be managed using: 
+- A master branch for tested, working code and asset design
+- A develop (or Test) branch for completed features currently being tested
+- Individual feature / implementation branches for design and writing logic
+
+## Test Plan ##
+Functional testing will be completed throughout the development process. Unit testing is possible through Unreal Engine's "Automation System Overview" framework, which is built on top of unit testing. However, we view the most relevant "testing" to be functional. In the event of complicated logic we can implement the Unreal testing framework, but that is likely to be very minimal. 
+
+## Deliverables and Sprint Plan ##
