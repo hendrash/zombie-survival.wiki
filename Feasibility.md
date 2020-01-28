@@ -71,12 +71,24 @@ Both members of the team will be responsible for game design and game logic. Pla
 **Ashley Hendrickon**: Landscape and primary design, lighting, landscape. Ashley will also focus on asset imports, controls, and enemy players. 
 
 ## Work Policies ##
-The git repository will be managed using: 
+The git repository will be managed as followed: 
 - A master branch for tested, working code and asset design
 - A develop (or Test) branch for completed features currently being tested
 - Individual feature / implementation branches for design and writing logic
 
 ## Test Plan ##
-Functional testing will be completed throughout the development process. Unit testing is possible through Unreal Engine's "Automation System Overview" framework, which is built on top of unit testing. However, we view the most relevant "testing" to be functional. In the event of complicated logic we can implement the Unreal testing framework, but that is likely to be very minimal. 
+Functional testing will be completed throughout the development process. Unit testing is possible through Unreal Engine's Automation System Overview framework, which is built on top of unit testing. However, we view the most relevant testing to be functional. In the event of complicated logic we can implement the Unreal testing framework, but that is likely to be very minimal. 
 
 ## Deliverables and Sprint Plan ##
+### Sprint 1 ###
+[[TODO]]
+
+### Sprint 2 ###
+**Our team expects to compile a more extensive list of Sprint 2 components as we**
+**progress through Sprint 1.**
+[[TODO]]
+
+### Sprint 3 ###
+**Our team expects to compile a more extensive list of Sprint 3 components as we**
+**progress through Sprints 1 and 2.**
+[[TODO]]
