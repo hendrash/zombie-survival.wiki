@@ -45,7 +45,7 @@ POST JSON:
 The system organization will be straight forward, as our game is all integrated through the unreal engine. There will be C++ classes that extend Unreal objects. The game will communicate with the Firebase API at several points during the program; when a user logs in, after a user plays a game, and when a user views high scores. 
 
 The Firebase API requests will utilize RESTful API practices.
-[[TODO: ADD WIREFRAME SCHEME FOR SYSTEM]]
+[Figure 1, System Organization](https://drive.google.com/file/d/1BQ8NUULWoBt4DPORTGyC7Tt1jtInOH2I/view?usp=sharing)
 
 ## Development ##
 The development will be completed in both the Unreal Engine IDE and Visual Studio. The Unreal Engine IDE will allow for the team to visually place, set, and customize assets and attributes on the map. Visual Studio will be used to create C++ classes that aid in customization of the game itself and develop game logic. The Firebase Database will be hosted through the Firebase online console, where rules and functions can be instantiated, and data can be viewed. The game will be tested and played through the Unreal Engine IDE throughout the development of the project and the Firebase database connection will be tested via the Firebase Console. 
@@ -66,11 +66,12 @@ The database could potentially be non-trivial. Because the Unreal project does n
 ## Division of Labor ##
 Both members of the team will be responsible for game design and game logic. Player, enemy, and other asset logic will be split up throughout the project. However, roles will be _roughly_ split up according to the following:
 
-**Blake Lapum**: Focus on character and game logic through C++ classes for camera affect, health system, player operations. Blake will also focus on the database connection and REST API requests, start screen, and high scores page.
+**Blake Lapum**: Because he has been working through tutorials connecting C++ code to Unreal objects, Blake will focus on character and game logic through C++ classes for camera affect, health system, player operations. Blake will also focus on the database connection and REST API requests, start screen, and high scores page, should we get that far.
 
-**Ashley Hendrickon**: Landscape and primary design, lighting, landscape. Ashley will also focus on asset imports, controls, and enemy players. 
+**Ashley Hendrickon**: Ashley has been researching world design through tutorials, so his primary goals to begin are to work with the landscape and primary design, lighting, and background. Ashley will also focus on asset imports, controls, and enemy players. 
 
 ## Work Policies ##
+As a team, it is important for us to have small commits. Because we are creating a game where so much is effected, making small commits and keeping up to date with the repository is crucial. 
 The git repository will be managed as followed: 
 - A master branch for tested, working code and asset design
 - A develop (or Test) branch for completed features currently being tested
@@ -81,14 +82,21 @@ Functional testing will be completed throughout the development process. Unit te
 
 ## Deliverables and Sprint Plan ##
 ### Sprint 1 ###
-[[TODO]]
+- Improve game landscape; add trees, hills, boulders, ditches, etc. with some basic motion logic
+- Apply continuous research to character development and logic
+- Add most of the assets we think we will need for the project
 
 ### Sprint 2 ###
 **Our team expects to compile a more extensive list of Sprint 2 components as we**
 **progress through Sprint 1.**
-[[TODO]]
+- Implement assets; traps, ammo, guns, restrictions, resources
+- Implement logic for interacting with the newly instantiated assets
+- Build health and damage system for destroying enemies or getting destroyed
+- Hunt for any bugs
 
 ### Sprint 3 ###
 **Our team expects to compile a more extensive list of Sprint 3 components as we**
 **progress through Sprints 1 and 2.**
-[[TODO]]
+- Improve general feel of the game
+- Make adjustments as needed to the look of the game
+- Implement database communication for users and / or scores
