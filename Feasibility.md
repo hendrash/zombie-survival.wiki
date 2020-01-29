@@ -44,8 +44,10 @@ POST JSON:
 ## System Organization ##
 The system organization will be straight forward, as our game is all integrated through the unreal engine. There will be C++ classes that extend Unreal objects. The game will communicate with the Firebase API at several points during the program; when a user logs in, after a user plays a game, and when a user views high scores. 
 
-The Firebase API requests will utilize RESTful API practices.
-[Figure 1, System Organization](https://drive.google.com/file/d/1BQ8NUULWoBt4DPORTGyC7Tt1jtInOH2I/view?usp=sharing)
+The Firebase API requests will utilize RESTful API practices. 
+
+![](https://github.com/hendrash/zombie-survival/blob/master/architecture.png)
+_Figure 1, System Architecture_
 
 ## Development ##
 The development will be completed in both the Unreal Engine IDE and Visual Studio. The Unreal Engine IDE will allow for the team to visually place, set, and customize assets and attributes on the map. Visual Studio will be used to create C++ classes that aid in customization of the game itself and develop game logic. The Firebase Database will be hosted through the Firebase online console, where rules and functions can be instantiated, and data can be viewed. The game will be tested and played through the Unreal Engine IDE throughout the development of the project and the Firebase database connection will be tested via the Firebase Console. 
