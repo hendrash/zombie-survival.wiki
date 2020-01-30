@@ -17,7 +17,12 @@ As stated earlier, creating and interfacing a back-end real-time database via Fi
 ## Code Repository Organization ##
 The code repository has been the primary issue we have been facing thus far. Unreal projects can get very large very quickly, which is a problem for GitHub's storage. GitHub allows 1GB of storage per repository for free, and the base project we pushed (with a generated .gitignore) was upward to about 750MB. Because we could quickly see the storage becoming an issue, we decided to set up a Git server on a local machine that is constantly connected to LAN via Ethernet connection. The custom Git server will allow the repository to grow as large as needed, resolving the storage issue. The current architecture we have is as follows: custom Git server for code, asset, general project commits and pushing, and the public GitHub page for the Wiki pages, and any other documents. 
 
-The architecture of our Git server with the Unreal project is pictured below. [[TODO: FINISH THIS SECTION, USE SCREENSHOT]]
+The Git server will contain the following:
+- Config: any configuration files, created by Unreal
+- Content: Assets, meshes, and other imported / created content
+- 'Zombie Survival.uproject': The project build
+- .gitignore: ignore files generated at run-time
+
 
 ## Database (Stretch Goal) ##
 Team Zombie will implement the Firebase C++ API, using the Realtime Database with RESTful HTTP requests to POST and GET database objects. The database will primarily store user data (games played, time playing, kills, other game statistics), and global high scores. The schema will include two tables, one for the users, and one for high scores. If time allows, we will also implement Firebase authentication, for secure user login and data storage. The requests will look something along the lines of below:
@@ -63,14 +68,29 @@ A potential solution is to host our Git repository via Google Drive. This will r
 The database could potentially be non-trivial. Because the Unreal project does not give a `Main` program driver, the placement of the database reference will have to be thought out. As of now, the plan is to instantiate the database via a class tied to a "Start" screen. The connection will be referenced through various classes and portions throughout the C++ code. For example, once instantiated, the user will be validated; when the game ends, the user / game data will be POSTed, and when a high-score page is selected, the score data will be retrieved and displayed. 
 
 ## Wireframes ##
-[[TODO : add screenshots]]
+The primary goal of the project is to develop the game itself; the following mock ups are stretch goals. 
+
+![](https://github.com/hendrash/zombie-survival/blob/master/start.PNG)
+
+_Figure 2, Start Screen Concept_
+
+
+![](https://github.com/hendrash/zombie-survival/blob/master/highscores.PNG)
+
+_Figure 3, High Scores Screen Concept_
+
+
+![](https://github.com/hendrash/zombie-survival/blob/master/login.PNG)
+
+_Figure 3, Log In Popup Concept_
+
 
 ## Division of Labor ##
 Both members of the team will be responsible for game design and game logic. Player, enemy, and other asset logic will be split up throughout the project. However, roles will be _roughly_ split up according to the following:
 
-**Blake Lapum**: Because he has been working through tutorials connecting C++ code to Unreal objects, Blake will focus on character and game logic through C++ classes for camera affect, health system, player operations. Blake will also focus on the database connection and REST API requests, start screen, and high scores page, should we get that far.
+**Blake Lapum**: Because he has been working through tutorials connecting C++ code to Unreal objects, Blake will focus on character and game logic through C++ classes for camera affect, health system, player operations. Blake also has a verse of experience with RESTful API calls, so he will also focus on the database connection and REST API requests, start screen, and high scores page, should we get that far.
 
-**Ashley Hendrickon**: Ashley has been researching world design through tutorials, so his primary goals to begin are to work with the landscape and primary design, lighting, and background. Ashley will also focus on asset imports, controls, and enemy players. 
+**Ashley Hendrickon**: Ashley has a keen interest in game development practices and has been researching world design through tutorials, so his primary goals are to begin to work with the landscape and primary design, lighting, and background. Ashley will also focus on asset imports, controls, and enemy players. 
 
 ## Work Policies ##
 As a team, it is important for us to have small commits. Because we are creating a game where so much is effected, making small commits and keeping up to date with the repository is crucial. 
