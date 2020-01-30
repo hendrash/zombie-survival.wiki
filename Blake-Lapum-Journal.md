@@ -25,4 +25,7 @@ Started research and documentation for feasibility report.
 ### 1/27/2020 (4.5 Hours) ###
 Continued research for feasibility, nearly finished report, started and finished presentation.
 
-## **Total: 18.0 Hours**
+### 1/29/2020 (1.5 Hours) ###
+Made mock ups of potential pages for the feasibility report, proof read, and finished report.
+
+## **Total: 19.5 Hours**
