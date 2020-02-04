@@ -28,4 +28,7 @@ Continued research for feasibility, nearly finished report, started and finished
 ### 1/29/2020 (1.5 Hours) ###
 Made mock ups of potential pages for the feasibility report, proof read, and finished report.
 
-## **Total: 19.5 Hours**
+### 2/3/2020 (2.0 Hours) ###
+Generated and linked C++ project. What should have been very simple took hours of digging through forums for a link / compile error. It came down to being the fact that there was a space in the project name. Removing the space cleared up the issues. 
+
+## **Total: 21.5 Hours**
