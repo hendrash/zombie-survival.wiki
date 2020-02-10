@@ -18,7 +18,7 @@ Once a basic map with a playable user-character is implemented, the next step is
 
 ## Progress Reflection ##
 ### Player Character ###
-
+The base character was created and the base functionality was extended. The player can move around, jump, and shoot his gun. 
 
 ### C++ Project ###
 
