@@ -31,4 +31,10 @@ Made mock ups of potential pages for the feasibility report, proof read, and fin
 ### 2/3/2020 (2.0 Hours) ###
 Generated and linked C++ project. What should have been very simple took hours of digging through forums for a link / compile error. It came down to being the fact that there was a space in the project name. Removing the space cleared up the issues. 
 
-## **Total: 21.5 Hours**
+### 2/6/2020 (3.0 Hours) ###
+Imported AI spawning system, weapon assets, researched free zombie assets online (mixamo.com). Tried to implement the spawning system, but ran into issues where the AI would spawn, but immediately delete itself. 
+
+### 2/6/2020 (3.5 Hours) ###
+Joined the discord AI spawning system channel and reached out for answers, and quickly received a response. I tweaked a few things and ended up getting the spawn system to work. The system spawned the characters, but they did not do anything. After more research, I got the AI to act like enemies and chase my character.
+
+## **Total: 28.0 Hours**
