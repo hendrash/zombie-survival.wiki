@@ -5,6 +5,7 @@
 ### Deliverables ###
 - [Prospectus](https://github.com/hendrash/zombie-survival/wiki/Prospectus)
 - [Feasibility Study](https://github.com/hendrash/zombie-survival/wiki/Feasibility)
+- [Sprint 1 Report](https://github.com/hendrash/zombie-survival/wiki/Sprint-1-Report)
 
 ### Journals ###
 - [Blake Lapum](https://github.com/hendrash/zombie-survival/wiki/Blake-Lapum-Journal)
