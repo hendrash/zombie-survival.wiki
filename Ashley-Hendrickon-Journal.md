@@ -23,4 +23,16 @@ Editing and adding color to the landscape. Unfortunately I delete the branch due
 #### 1/27/2020 (2 hours)
 Debugging web server and debugging openssh-server. ssh is saying port 20 is closed 
 
-# Total 20 Hours
+#### 2/01/2020 (2 hours)
+Created the trench and added coloring to the trench
+
+#### 2/03/2020 (2 hours)
+Added some foliage and factories to the landscape 
+
+#### 2/05/2020 (3 hours)
+Created a river but still needs work for when the character is in the water
+
+#### 2/10/2020 (2 hours)
+Work on the sprint report and added cards the zenhub
+
+# Total 29 Hours
