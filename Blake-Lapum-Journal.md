@@ -37,4 +37,10 @@ Imported AI spawning system, weapon assets, researched free zombie assets online
 ### 2/6/2020 (3.5 Hours) ###
 Joined the discord AI spawning system channel and reached out for answers, and quickly received a response. I tweaked a few things and ended up getting the spawn system to work. The system spawned the characters, but they did not do anything. After more research, I got the AI to act like enemies and chase my character.
 
-## **Total: 28.0 Hours**
+### 2/9/2020 (2.0 Hours) ###
+Created issues for that were completed during the first sprint and added issues for the foreseeable future. Researched different places to get free assets, as the Unreal marketplace does not have any free zombie packages. 
+
+### 2/10/2020 (6.0 Hours) ###
+Ashley and I met up and nearly completed the first sprint report. After class, I finished up the sprint report. I proof read, generated the burndown chart, and finished up any loose ends that were contained in the sprint 1 issues. I added zombie assets and animations, along with a new character asset. 
+
+## **Total: 36.0 Hours**
