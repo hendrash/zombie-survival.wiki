@@ -43,4 +43,7 @@ Created issues for that were completed during the first sprint and added issues 
 ### 2/10/2020 (6.0 Hours) ###
 Ashley and I met up and nearly completed the first sprint report. After class, I finished up the sprint report. I proof read, generated the burndown chart, and finished up any loose ends that were contained in the sprint 1 issues. I added zombie assets and animations, along with a new character asset. 
 
-## **Total: 36.0 Hours**
+### 2/17/2020 (2.5 Hours) ###
+Spawning zombies in an area on the map, changed the default zombie to an imported asset, changed starting gun from the default gun to an AK-47. 
+
+## **Total: 38.5 Hours**
