@@ -35,4 +35,17 @@ Created a river but still needs work for when the character is in the water
 #### 2/10/2020 (2 hours)
 Work on the sprint report and added cards the zenhub
 
-# Total 29 Hours
+#### 2/14/2020 (2 hours)
+Create color while player is in the water 
+added buildings
+
+#### 2/15/2020 (2 hours)
+Merge conflict and I had completely redo creating water  
+
+#### 2/17/2020 (2 hours)
+Researched and added foliage 
+
+#### 2/24/2020 (1 hour)
+worked on the presentation 
+
+# Total 35 Hours
