@@ -46,4 +46,10 @@ Ashley and I met up and nearly completed the first sprint report. After class, I
 ### 2/17/2020 (2.5 Hours) ###
 Spawning zombies in an area on the map, changed the default zombie to an imported asset, changed starting gun from the default gun to an AK-47. 
 
-## **Total: 38.5 Hours**
+### 2/20/2020 (2.0 Hours) ###
+Worked on logic to deal damage to zombies, death scenes, implementing my own zombie AI and animations.
+
+### 2/24/2020 (8.5 Hours) ###
+Completed health system, can now kill zombies, deal and take damage, and when the player is killed, a "game over" screen is shown, where the user can choose to play again. I also worked on the presentation, created the burndown chart, new issues for sprint 3, and spent the last few hours trying to improve my Unreal editor experience. The editor is **excruciatingly** slow and playing the game / debugging is laggy and unbearable. I believe the project is way too large, and assets that are unused should be purged. There is no reason the engine should take up >90% of my CPU, nor should the folder be north of 30GB in which our project lives. This has made the engine extremely frustrating to use and has been extremely discouraging. Because the project is going to continue to grow, we need a solution **ASAP**. 
+
+## **Total: 49.0 Hours**
