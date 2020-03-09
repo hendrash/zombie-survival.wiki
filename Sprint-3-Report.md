@@ -29,22 +29,26 @@ The landscape did not progress as we predicted through sprint three. The main po
 ### Player Character ###
 Much like the zombie AI, the player character portion of this sprint was under-performed. Optimization and storage reduction was a much higher priority, so everything else took a back seat. The player character goals for this sprint have begun to take place, but are not ready to be “shippable” as part of the sprint. 
 
+### Optimization ###
+We are happy with the progress we made with the optimization, as the game is much smoother to play. The main solution is described via the landscape portion above. However, as discussed, we also removed large assets that were not being used in the project (for example, when we imported asset bundles, they had maps included, which were large and redundant). We also spent time cleaning the repository in general, as storage was becoming an issue. 
 
 ## Problems Encountered ##
 ### Zombie AI ###
 While the progress made on the zombie AI this sprint was relatively simple, the main problem encountered was the “waves” implementation. The spawn system was not created to spawn in waves, but after conversations and support with the creator of the system, he has provided necessarily support, documentations, and examples to be able to use the system for wave-spawning. 
 
 ### Landscape ###
-I researched and played with different optimizations that I could use to reduce lag spending about 4 to 5 hours watching youtube videos and researching. I found a bunch of solutions you can import LOD rendering customized for your asset. You can build lod rendering for your asset however unfortunately a lot of these are extremely complicated solutions and need to be done either inside the unreal mesh editor or blender. So I was only able to implement simple solutions. I'm not sure how to update the foliage while it's on the board so I add to completely redo the foliage multiple times. I set up an invisible wall to stop the user from just walking off the side of the map but after playing with it i decided it didn't look right so I removed all the invisible walls and set up mountains and a river separating the mountains from the playable land. This was a way I could use up a lot of the land and reduce the total number of foliage I was using. Even after all of my research and attempts there still is an optimization issue but it's much better than it was. The texture streaming thread pool is over 315 MiB  
+There was several hours spent researching and watching tutorials on how to optimize the landscape. We found LOD rendering, which is customized rendering for each asset. This can be done in the Unreal Mesh editor or Blender, but is much too complicated for our purpose. This forced our hand to use a more simplistic solution, which was resetting the foliage with more basic settings. The foliage was added and removed several times due to update errors, which took time. 
+
+Aside from performance issues related to the landscape, we also ran into issues when creating borders to the map (so the player cannot fall off the map). At first, we implemented an invisible wall. However, this solution looked rough, as the player was just forced to stop. Instead, we created mountain ranges so the player physically could not navigate off the map. 
 
 ### Player Character ###
 The player character logic is coming along smoothly. There has been no hindering problems to date, as there is a multitude of support for both first and third person Unreal documentation online. YouTube has been a key research tool when creating weapon logic and simple player logic. 
 
 ### Performance ###
-(Ashley) All of the performance enhancing optimizations that I dealt with were in the landscape which I talked about in depth above  
+The issues pertaining to performance are talked about above in the landscape section. Apart from the landscape, there was no issue removing unused assets and reworking the repository, as a whole. However, with all these changes to the project, the compilation time of the project (and the opening of the project) has been impacted greatly. When updating the project, opening and compiling the project takes a substantial amount of time. 
 
 ### Effort Evaluation ###
-Spring break greatly hindered our projected progress. We were able to work out some performance issues, work on the landscape, and work through some new implementations with the zombie AI and player character, but we did not come close to completing everything we set out for ourselves, as we bit off more than we could chew this sprint. While this may be the case, the game is still headed in a direction that we are pleased with. We have a base game; a player can walk around the leve, kill zombies, and die, while lag is kept to a minimum. Moving forward, we are going to continue building on this progress in a more organized manner through which we define via ZenHub issues. 
+Spring break greatly hindered our projected progress. We were able to work out some performance issues, work on the landscape, and work through some new implementations with the zombie AI and player character, but we did not come close to completing everything we set out for ourselves. We bit off more than we could chew this sprint. While this may be the case, the game is still headed in a direction that we are pleased with. We have a base game; a player can walk around the leve, kill zombies, and die, while lag is kept to a minimum. Moving forward, we are going to continue building on this progress in a more organized manner through which we define via ZenHub issues. 
 
 ## Projected Progress ##
 ### Zombie AI ###
@@ -54,8 +58,7 @@ The zombie AI is not where we planned it to be by the end of sprint three. The l
 While the player character (weapon logic) is not completely where it should be for the beginning of sprint four, the research and first steps are. As mentioned, the weapon logic has been started but is not currently at a “shippable” state. For sprint four, the plan is to implement weapon ammo, and the ability for a player to carry multiple weapons on their person. 
 
 ### Landscape ####
-The landscape is not complete for the whole map yet I think I have it to where I want it for a small portion of it. I researched to reduce the amount of threads that are being dedicated to the texture thread pool but the suggestions are so vague it's hard to pinpoint a solution. By the next sprint I hope to have the whole map complete then I can call the landscape complete and hopefully move on to some of the logic and lighting. I want to add more factory buildings and dead trees around those buildings without adding too much lag.   
- 
+The landscape is still a steady work in progress, and likely will be the entirety of the course. For sprint four, the plan is to add more factory buildings, dead trees, and continue to build on the creepy feel of the game. While we plan on adding a substantial amount to the landscape this sprint, we also have to fight ourselves to keep performance and optimization high. 
 
 ## Update of Burn Down Chart ##
 ### Summary ###
@@ -64,18 +67,16 @@ Below is a screen capture of our burndown chart.
 ![](link to burndown chart)
 _Figure 1, Sprint 3 Burndown Chart_
 
-Details here
+Sprint three produced underwhelming progress due to spring break and schedules. That aside, ZenHub has been a problem to date. Because we do not necessarily know what implementing specific features entail, we have been overly broad with creating issues. We aimed to change that this sprint; we created more specific issues and assigned them to more broad Epics. With simplifying the issues to be more specific came a more narrowed scope for each issue, which is a good thing moving forward. However, our burndown chart and general progress this sprint is very underwhelming due to dealing with performance issues and spring break. To be completely honest, we defined more issues for this sprint than we should have anticipated completing. 
 
 ## Changes to Burn Down Chart ##
-burndown chart
+Below is the documentation for the changes made to the burndown chart for Sprint 4.
 
-### Issues Moved to Sprint 2 ###
+### Issues Moved to Sprint 4 ###
 issues moved
 
-### Issues Created for Spring 2 ###
+### Issues Created for Spring 4 ###
 issues here
 
 ## Conclusion ##
-conclusion here
-
-
+Though the sprint was not our best one to date, the progress of the project is still propelling forward and we believe we are on good pace to have a responsive, in depth game come finals week. We have our work cut out for us, but we have a solid foundation and now we just have to build off it. Our ZenHub use has still be lacking, but this **will** change for sprint four. We have defined more specific issues that we can “cross off” without being too broad, we have communicated as to which aspects we will each be focusing on, and we agreed to make sprint four our best sprint yet. Overall, sprint three was not our best one, but we will really be keying in moving forward. 
