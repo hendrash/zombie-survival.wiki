@@ -13,7 +13,7 @@ It was determined after sprint two that the lag issue (which is also part of the
 ### Player Character ###
 The player character was in a good place following the second sprint. The player had a new starting gun, the bullets were now small objects rather than large neon balls, and the weapons killed zombies. The goal of this sprint, in terms of the player character, was to improve weapon logic and implement weapons. Specifically, we wanted to allow the character to carry multiple weapons at a time and toggle between them, and basic weapon logic to pick up and drop weapons, display the amount of ammo, and get started on an ammunition system. 
 
-### Optimization### 
+### Optimization ### 
 
 Toward the end of sprint two and as the project became larger, we experienced heavy lag and optimization issues, with the CPU usage being off the charts. This was a huge issue, and was the most important part of sprint three. We aimed to reduce the number of objects being rendered at run time (meaning, remove any foliage or landscape pieces that were ‘overkill’), remove unused assets from the project itself, and clean the repository as a whole. 
 
