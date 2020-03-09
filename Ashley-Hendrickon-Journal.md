@@ -48,4 +48,17 @@ Researched and added foliage
 #### 2/24/2020 (1 hour)
 worked on the presentation 
 
-# Total 35 Hours
+#### 2/27/2020 (3 hour)
+Set up invisible was around acting as a parameter to stop users from
+falling off the face of the earth
+
+#### 2/28/2020 (3 hours)
+Tried to research how to optimize efficiency
+Lod culling, Density, scaling, static lighting    
+Completely redoing the foliage  
+
+#### 3/01/2020 (3 hours)
+The removed the invisible wall set up mountains 
+Completely redo  foliage 2 more times 
+
+# Total 44 Hours
