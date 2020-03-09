@@ -1,6 +1,5 @@
 ### Home ###
 - [Zombie Wiki](https://github.com/hendrash/zombie-survival/wiki)
-- Resources (TODO) 
 
 ### Deliverables ###
 - [Prospectus](https://github.com/hendrash/zombie-survival/wiki/Prospectus)
