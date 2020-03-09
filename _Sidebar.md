@@ -6,6 +6,7 @@
 - [Feasibility Study](https://github.com/hendrash/zombie-survival/wiki/Feasibility)
 - [Sprint 1 Report](https://github.com/hendrash/zombie-survival/wiki/Sprint-1-Report)
 - [Sprint 2 Presentation](https://github.com/hendrash/zombie-survival/wiki/Sprint-2-Presentation)
+- [Sprint 3 Report](https://github.com/hendrash/zombie-survival/wiki/Sprint-3-Report)
 
 ### Journals ###
 - [Blake Lapum](https://github.com/hendrash/zombie-survival/wiki/Blake-Lapum-Journal)
