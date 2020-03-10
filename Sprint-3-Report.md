@@ -5,7 +5,7 @@ Our group, team Zombie, aimed to create a responsive first person shooter zombie
 This sprint, we have moved all of our smaller issues into large epics that will last the entirety of the semester. The Epics include Zombie AI, Landscape, Player Character, and performance. These have been moved to epics for simplicity in creating issues for each sprint and following a tighter plan, rather than just stating “work on zombie AI”. We think this will help us stay on a better track. There may still be the odd-off issue (for example, implementing a start screen does not fall into any of those categories), but we plan to create issues based on these epics moving forward. 
 
 ### Zombie AI ###
-The zombie AI had a good start coming out of sprint two; the AI chased the player character, could die and could kill the player character. This sprint, the zombie AI was to be smoothed out, and add more logic. We aimed to implement specific zombie characters (specific assets with custom movements, which can be imported all-in-one from [mixamo.com](mixamo.com)), and spawn the zombies in waves. 
+The zombie AI had a good start coming out of sprint two; the AI chased the player character, could die and could kill the player character. This sprint, the zombie AI was to be smoothed out, and add more logic. We aimed to implement specific zombie characters (specific assets with custom movements, which can be imported all-in-one from [mixamo.com](mixamo.com)), and spawn the zombies in waves. We also aimed to spawn health, ammo and weapons throughout the map. 
 
 ### Landscape ###
 It was determined after sprint two that the lag issue (which is also part of the optimization epic) was closely tied to the landscape. The amount of objects being created and viewed during runtime is too much for our computers (and probably most computers) to handle / render. The goal this sprint was to reduce the amount of landscape rendering to make the game as smooth as possible. While the optimization took precedence, we also aimed to create more areas of the map, including a small town, a farm, and more buildings beyond the already-existing river. 
@@ -19,7 +19,7 @@ Toward the end of sprint two and as the project became larger, we experienced he
 
 ## Progress Reflection ##
 ### Zombie AI ###
-The zombie AI was improved this sprint, but not in the way that we had intended. The zombie spawns were placed more relatively and the spawn radius, zombie alerts (distance to when a zombie will be alerted a player is near), and number of zombies spawned were improved. The zombie wave logic was researched and is ready to be applied, but with the format of the sprint (spring break and sickness), the two explicitly defined issues were not yet addressed. 
+The zombie AI was improved this sprint, but not in the way that we had intended. The zombie spawns were placed more relatively and the spawn radius, zombie alerts (distance to when a zombie will be alerted a player is near), and number of zombies spawned were improved. The zombie wave logic was researched and is ready to be applied, but with the format of the sprint (spring break and sickness), the explicitly defined issues were not yet addressed. 
 
 ### Landscape ###
 The landscape did not progress as we predicted through sprint three. The main portion of the sprint was spent on optimizing the landscape and optimizing how the assets were used in the landscape itself. While the performance is substantially better and a lot was learned, we feel this took away from the general feel of the map. We were able to reduce the number of grass foliage from 15,000 to 433 and the flower foliage from 2,700 to 255  by changing scalability settings and density settings. The downside, however, is that it does not look as complex as we had before. The map ground is more bare than it was before, but we feel the look is still “wild” and overgrown, so this is serious progress and are pleased with how the performance has increased as a result. 
@@ -27,7 +27,7 @@ The landscape did not progress as we predicted through sprint three. The main po
 >It is also worth noting that after hours of research and tutorials, it was discovered that optimization and rendering could be customized. If we were a professional team set to deploy a game to market, there would be a seperate team in charge of rendering and optimization (i.e., how much should render based on how far away it is, movement from a distance, etcetera). However, we do not have the time or resources to write custom rendering classes, so this will continue to be an epic and be a work in progress moving forward. 
 
 ### Player Character ###
-Much like the zombie AI, the player character portion of this sprint was under-performed. Optimization and storage reduction was a much higher priority, so everything else took a back seat. The player character goals for this sprint have begun to take place, but are not ready to be “shippable” as part of the sprint. 
+Much like the zombie AI, the player character portion of this sprint was under-performed. Optimization and storage reduction was a much higher priority, so everything else took a back seat. The player character goals for this sprint have begun to take place, but are not ready to be “shippable” as part of the sprint. The spawning of resources around the map did not get implemented, primarily because we do not have an ammo system yet. The logic is easily adaptable, as it is much like the zombie spawning. 
 
 ### Optimization ###
 We are happy with the progress we made with the optimization, as the game is much smoother to play. The main solution is described via the landscape portion above. However, as discussed, we also removed large assets that were not being used in the project (for example, when we imported asset bundles, they had maps included, which were large and redundant). We also spent time cleaning the repository in general, as storage was becoming an issue. 
@@ -45,7 +45,7 @@ Aside from performance issues related to the landscape, we also ran into issues 
 The player character logic is coming along smoothly. There has been no hindering problems to date, as there is a multitude of support for both first and third person Unreal documentation online. YouTube has been a key research tool when creating weapon logic and simple player logic. 
 
 ### Performance ###
-The issues pertaining to performance are talked about above in the landscape section. Apart from the landscape, there was no issue removing unused assets and reworking the repository, as a whole. However, with all these changes to the project, the compilation time of the project (and the opening of the project) has been impacted greatly. When updating the project, opening and compiling the project takes a substantial amount of time. 
+Fixing performance issues was the highest priority for this sprint, and took much more time than we had anticipated. The issues pertaining to performance are talked about above in the landscape section. Apart from the landscape, there was no issue removing unused assets and reworking the repository, as a whole. However, with all these changes to the project, the compilation time of the project (and the opening of the project) has been impacted greatly. When updating the project, opening and compiling the project takes a substantial amount of time. 
 
 ### Effort Evaluation ###
 Spring break greatly hindered our projected progress. We were able to work out some performance issues, work on the landscape, and work through some new implementations with the zombie AI and player character, but we did not come close to completing everything we set out for ourselves. We bit off more than we could chew this sprint. While this may be the case, the game is still headed in a direction that we are pleased with. We have a base game; a player can walk around the leve, kill zombies, and die, while lag is kept to a minimum. Moving forward, we are going to continue building on this progress in a more organized manner through which we define via ZenHub issues. 
@@ -72,11 +72,30 @@ Sprint three produced underwhelming progress due to spring break and schedules. 
 ## Changes to Burn Down Chart ##
 Below is the documentation for the changes made to the burndown chart for Sprint 4.
 
+### Issues Moved to the Icebox ###
+We moved [building a small farm](https://github.com/hendrash/zombie-survival/issues/24) and [a small town](https://github.com/hendrash/zombie-survival/issues/26) to the icebox for potential future implementation. We deemed adding massive areas of buildings like this could be done later on when we have time, and we are more worried about the game aspects as of now. 
+
+We also moved the creation of the [start screen](https://github.com/hendrash/zombie-survival/issues/15) to the icebox for future implementation. This will be a necessity before the project is finished, but is not as important as other things we need to focus on for sprint 4. 
+
+[Adjusting lighting](https://github.com/hendrash/zombie-survival/issues/36) to make the map a darker, night-time feel has been deemed important, but not important enough to prioritize on sprint 4. 
+
 ### Issues Moved to Sprint 4 ###
-issues moved
+[Zombie Waves](https://github.com/hendrash/zombie-survival/issues/8) - Implement a basic "wave" spawning system for zombies.
+
+[Implement a simple, realistic looking zombie character with imported animations](https://github.com/hendrash/zombie-survival/issues/12)
+
+[Allow User to Toggle / Use Multiple Weapons](https://github.com/hendrash/zombie-survival/issues/17) - Allow the user to carry a secondary weapon. 
+
+[Create weapon logic to cycle through a set amount of ammo, deal different damages for different bullets](https://github.com/hendrash/zombie-survival/issues/37)
+
+[Basic Spawn of Health & Guns](https://github.com/hendrash/zombie-survival/issues/11) - Part of the weapon logic to be done this sprint is picking up / dropping weapons, so when we are creating the logic we will create static spots on the map where specific things spawn, for a simplistic, first version (easily achievable through the spawn system). 
 
 ### Issues Created for Spring 4 ###
-issues here
+[Pick-up / Drop Weapons](https://github.com/hendrash/zombie-survival/issues/44) - Split off of weapon logic (ammo) issue described above. Initially, this was going to be part of that issue, but it was decided that this could be its own separate entity. 
+
+[Add dead trees throughout the map to add to the creepy vibe](https://github.com/hendrash/zombie-survival/issues/45)
+
+[Add more factory buildings to fill out the map more](https://github.com/hendrash/zombie-survival/issues/46)
 
 ## Conclusion ##
 Though the sprint was not our best one to date, the progress of the project is still propelling forward and we believe we are on good pace to have a responsive, in depth game come finals week. We have our work cut out for us, but we have a solid foundation and now we just have to build off it. Our ZenHub use has still be lacking, but this **will** change for sprint four. We have defined more specific issues that we can “cross off” without being too broad, we have communicated as to which aspects we will each be focusing on, and we agreed to make sprint four our best sprint yet. Overall, sprint three was not our best one, but we will really be keying in moving forward. 
