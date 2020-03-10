@@ -64,10 +64,10 @@ The landscape is still a steady work in progress, and likely will be the entiret
 ### Summary ###
 Below is a screen capture of our burndown chart.
 
-![](link to burndown chart)
+![](https://github.com/hendrash/zombie-survival/blob/master/Sprint3_burndown.png)
 _Figure 1, Sprint 3 Burndown Chart_
 
-Sprint three produced underwhelming progress due to spring break and schedules. That aside, ZenHub has been a problem to date. Because we do not necessarily know what implementing specific features entail, we have been overly broad with creating issues. We aimed to change that this sprint; we created more specific issues and assigned them to more broad Epics. With simplifying the issues to be more specific came a more narrowed scope for each issue, which is a good thing moving forward. However, our burndown chart and general progress this sprint is very underwhelming due to dealing with performance issues and spring break. To be completely honest, we defined more issues for this sprint than we should have anticipated completing. 
+Sprint three produced underwhelming progress due to spring break and schedules. That aside, ZenHub has been a problem to date. Because we do not necessarily know what implementing specific features entail, we have been overly broad with creating issues. We aimed to change that this sprint; we created more specific issues and assigned them to more broad Epics. With simplifying the issues to be more specific came a more narrowed scope for each issue, which is a good thing moving forward. However, our burndown chart and general progress this sprint is very underwhelming due to dealing with performance issues and spring break. To be completely honest, we defined more issues for this sprint than we should have anticipated completing. We aimed at taking on too much this sprint. 
 
 ## Changes to Burn Down Chart ##
 Below is the documentation for the changes made to the burndown chart for Sprint 4.
@@ -90,7 +90,7 @@ We also moved the creation of the [start screen](https://github.com/hendrash/zom
 
 [Basic Spawn of Health & Guns](https://github.com/hendrash/zombie-survival/issues/11) - Part of the weapon logic to be done this sprint is picking up / dropping weapons, so when we are creating the logic we will create static spots on the map where specific things spawn, for a simplistic, first version (easily achievable through the spawn system). 
 
-### Issues Created for Spring 4 ###
+### Issues Created for Sprint 4 ###
 [Pick-up / Drop Weapons](https://github.com/hendrash/zombie-survival/issues/44) - Split off of weapon logic (ammo) issue described above. Initially, this was going to be part of that issue, but it was decided that this could be its own separate entity. 
 
 [Add dead trees throughout the map to add to the creepy vibe](https://github.com/hendrash/zombie-survival/issues/45)
