@@ -58,4 +58,7 @@ Removed unused assets taking up space in the repository (i.e., maps that were im
 ### 3/08/2020 (4.5 Hours) ###
 Trouble shooting the Unreal Editor. It will not open the project, now. Very frustrating. 
 
-## **Total: 56.0 Hours**
+### 3/09/2020 (4.5 hours) ###
+Finally got the Unreal editor to work; turns out, I was not being "patient" enough (in this case, patient means waiting over two hours for the project to build before the editor started up). I also worked on and polished the sprint 3 report and created / moved issues around for sprint 4. 
+
+## **Total: 60.5 Hours**
