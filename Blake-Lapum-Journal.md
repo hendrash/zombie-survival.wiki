@@ -61,4 +61,7 @@ Trouble shooting the Unreal Editor. It will not open the project, now. Very frus
 ### 3/09/2020 (4.5 hours) ###
 Finally got the Unreal editor to work; turns out, I was not being "patient" enough (in this case, patient means waiting over two hours for the project to build before the editor started up). I also worked on and polished the sprint 3 report and created / moved issues around for sprint 4. 
 
+### 3/11/2020 (3.0 Hours) ###
+Worked on using different weapons with the player character. HEAVILY improved the player character by importing a new asset package that included a player character with new weapons and animations for using said weapons [(free this month on the UE4 marketplace)](https://www.unrealengine.com/marketplace/en-US/product/fps-assault-pack)
+
 ## **Total: 60.5 Hours**
