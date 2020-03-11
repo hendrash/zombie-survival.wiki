@@ -64,4 +64,4 @@ Finally got the Unreal editor to work; turns out, I was not being "patient" enou
 ### 3/11/2020 (3.0 Hours) ###
 Worked on using different weapons with the player character. HEAVILY improved the player character by importing a new asset package that included a player character with new weapons and animations for using said weapons [(free this month on the UE4 marketplace)](https://www.unrealengine.com/marketplace/en-US/product/fps-assault-pack)
 
-## **Total: 60.5 Hours**
+## **Total: 63.5 Hours**
