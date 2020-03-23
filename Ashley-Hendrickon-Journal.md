@@ -61,4 +61,17 @@ Completely redoing the foliage
 The removed the invisible wall set up mountains 
 Completely redo  foliage 2 more times 
 
-# Total 44 Hours
+#### 3/01/2020 (2 hours)
+Write up sprint report 
+
+#### 3/20/2020 (2 hour)
+Added factories, other buildings and sculpted land beneath
+  
+#### 3/21/2020 (2 hour)
+Added factories behind mountains and added trees and other miscellaneous objects
+I also went and touched up some of the land beneath buildings
+
+#### 3/23/2020
+Work on sprint report (2 hour)
+
+# Total 52 Hours
