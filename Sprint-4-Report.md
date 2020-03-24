@@ -29,17 +29,17 @@ The zombie AI did not experience any issues, as the majority of the work done wi
 Because the map is not flat and contains dips, divots and hills, placing some buildings in some spots became difficult; portions would float while other portions sunk into the ground. While this was frustrating at first glance, using the Unreal sculpting tool to flatten spots before placing buildings was key in obtaining an attractive landscape. 
 
 ### Player Character ###
-The player character experienced 
+The player character experienced no more than bumps in the road. The implementation of the new character was simple and intuitive, and no issues worth reporting were run into. 
 
 ### Effort Evaluation ###
-
+We are extremely pleased with the effort for this sprint. Even though we faced extreme obstacles (COVID-19, switching to online learning, etcetera), we were able to achieve a substantial amount of what we set out to achieve during this sprint. Though the zombie AI still needs improvements and implementations, the player character has been improved immensely and more complex logic has been implemented, and the landscape is “done” as of now. We are extremely proud of what we achieved during this sprint under the circumstances and obstacles faced. 
 
 ## Projected Progress ##
 ### Zombie AI ###
-
+In terms of sprint five, the plan is to implement the issues moved from sprint four in a more complex manner; instead of adding a single zombie character and animation, focus will be shifted to add several different characters with a multitude of animations. 
 
 ### Player Character ###
-
+The player character will sit on the backburner during sprint five. Unless quick changes or implementations are needed, the zombie AI and character are a higher priority. 
 
 ### Lighting / Landscape ####
 Due to simplicity when developing the game, we left the game in a day-time setting. For sprint five, this will change to nighttime, giving creepier feel to the game. Another feature to be added is the appearance that the player is using a flashlight to navigate the nightly landscape, giving another creepy edge to the game. Aside from the lighting, there are a few basic landscape needs, including making the water swimmable, and continuing rendering optimization. 
@@ -51,20 +51,22 @@ Below is a screen capture of our burndown chart.
 ![](https://github.com/hendrash/zombie-survival/blob/master/sprint4_burndown.png)
 _Figure 1, Sprint 4 Burndown Chart_
 
-Sprint four produced …. TODO
+Sprint four produced tremendous progress. We have a base game with a complete landscape, an ammunition system, a health system, and a death / kill system. Sprint five will primarily be building upon the progress so far, with the primary focus of the zombie AI. Overall, sprint four was a success. 
 
 ## Changes to Burn Down Chart ##
 Below is the documentation for the changes made to the burndown chart for Sprint 4.
 
 ### Issues Moved to Sprint 5 ###
-[Zombie Waves](https://github.com/hendrash/zombie-survival/issues/8) - Implement a basic "wave" spawning system for zombies.
+[Zombie Waves](https://github.com/hendrash/zombie-survival/issues/8) - Implement a "wave" spawning system for zombies.
 
-[Implement a simple, realistic looking zombie character with imported animations](https://github.com/hendrash/zombie-survival/issues/12)
-
-[Basic Spawn of Health & Guns](https://github.com/hendrash/zombie-survival/issues/11) - Part of the weapon logic to be done this sprint is picking up / dropping weapons, so when we are creating the logic we will create static spots on the map where specific things spawn, for a simplistic, first version (easily achievable through the spawn system).
+[Implement several simple, realistic looking zombie characters with imported animations](https://github.com/hendrash/zombie-survival/issues/12)
 
 ### Issues Created for Sprint 5 ###
+[Transition from daytime to nighttime](https://github.com/hendrash/zombie-survival/issues/47)
 
+[Give the appearance the player character is holding a flashlight in the night](https://github.com/hendrash/zombie-survival/issues/48) (blocked by the implementation of [Transition from daytime to nighttime](https://github.com/hendrash/zombie-survival/issues/47)
+
+[Make the river swimmable](https://github.com/hendrash/zombie-survival/issues/49) 
 
 ## Conclusion ##
-
+Sprint four was our best sprint to date. With the world seemingly falling apart, we were able to hit most of our projected progress and really build upon our game. Sprint five will bring to light potential issues as we continue to implement more complex features and implementations, but our goals are set and because of the way sprint five is structured, we should achieve our goals (and then some, hopefully).
