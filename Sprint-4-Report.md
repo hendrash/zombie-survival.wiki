@@ -1,22 +1,22 @@
 ## Introduction ##
-Our group, team Zombie, aimed to create a responsive first person shooter zombie game through the Unreal Engine as part of a start up for GVSU Comuter Science Capstone, CIS 467. Our project is heavily dependent on the Unreal Engine and Blueprint code connecting everything together. Thus far, we have divided our tasks as follows: Blueprint creation and implementation, AI spawn system, player character / weapon logic (Blake), and landscape design, asset importation, performance optimization (Ashley).
+Our group, team Zombie, aimed to create a responsive first-person shooter zombie game through the Unreal Engine as part of a startup for GVSU Computer Science Capstone, CIS 467. Our project is heavily dependent on the Unreal Engine and Blueprint code connecting everything together. Thus far, we have divided our tasks as follows: Blueprint creation and implementation, AI spawn system, player character / weapon logic (Blake), and landscape design, asset importation, performance optimization (Ashley).
 
 ## Intended Progress ##
 ### Zombie AI ###
-Coming out of sprint three, our progress for the zombie AI seemed to come to a halt. For sprint four, the zombie AI was a main point. We were to implement a simplistic zombie wave system, and implement different zombie characters with animations. 
+Coming out of sprint three, our progress for the zombie AI seemed to come to a halt. For sprint four, the zombie AI was a main point. We were to implement a simplistic zombie wave system and implement different zombie characters with animations. 
 
 ### Landscape ###
-The landscape design has been a semester-long process for the project, so a primary focus for this sprint was to ‘finish’ the landscape for the game map by filling it with trees, desbree, and more factories and houses spanning across the map. 
+The landscape design has been a semester-long process for the project, so a primary focus for this sprint was to ‘finish’ the landscape for the game map by filling it with trees, debris, and more factories and houses spanning across the map. 
 
 ### Player Character ###
-The player character has been in a good place to date, but could be improved on; the look and feel, itself, worked but did not look up to par with our vision. During sprint four, we intended on heavily improving the player character by allowing the user to switch to a secondary weapon, implement an ammunition system, and allow a user to pick up / drop a weapon. It was also planned to create static (though, ‘random’) locations where ammo and health spawned. 
+The player character has been in a good place to date but could be improved on; the look and feel, itself, worked but did not look up to par with our vision. During sprint four, we intended on heavily improving the player character by allowing the user to switch to a secondary weapon, implement an ammunition system, and allow a user to pick up / drop a weapon. It was also planned to create static (though, ‘random’) locations where ammo and health spawned. 
 
 ## Progress Reflection ##
 ### Zombie AI ###
-The zombie AI progress did not completely meet our expectation, but is well on its way. While the changes are not “shippable” for this sprint, the issues are in progress and will be further worked on in sprint five. The importation of zombie animations and characters was not as trivial as we had once thought, and was deemed lower priority than what we did achieve this sprint. 
+The zombie AI progress did not completely meet our expectation but is well on its way. While the changes are not “shippable” for this sprint, the issues are in progress and will be further worked on in sprint five. The importation of zombie animations and characters was not as trivial as we had once thought and was deemed lower priority than what we did achieve this sprint. 
 
 ### Landscape ###
-The landscape came together extremely well this sprint. Because of previous sprints and performance issues due to landscape, we were reluctant to continue manipulation of the landscape. However, when keeping performance in mind, we were able to create an optimized landscape by taking advantage of rendering and user-illusion (rendering only part of buildings). This sprint went so well that we deemed that, unless we have excess time, the landscape for the game is complete. The landscape is now filled with trees, desbree, houses and factories. 
+The landscape came together extremely well this sprint. Because of previous sprints and performance issues due to landscape, we were reluctant to continue manipulation of the landscape. However, when keeping performance in mind, we were able to create an optimized landscape by taking advantage of rendering and user-illusion (rendering only part of buildings). This sprint went so well that we deemed that, unless we have excess time, the landscape for the game is complete. The landscape is now filled with trees, debris, houses and factories. 
 
 ### Player Character ###
 The player character improved immensely this sprint, as we achieved all of what we set out to. With the help of [a free assault asset package this month](https://www.unrealengine.com/marketplace/en-US/product/fps-assault-pack), we were able to achieve a much smoother, much more complex player character, as the pack came with out-of-the-box animations to sprint, melee, reload, aim down sight, shoot, crouch, and throw a grenade. With much leg work out of the way, we were able to implement complex blueprint logic to kill zombies more efficiently (i.e., we do not spawn a physical shot anymore and have cleaner mathematics), create an ammunition system and display it on the screen, switch weapons, and pick up / drop another weapon (which implies that we did create simple spawn beacons for health, ammunition). 
@@ -42,7 +42,7 @@ In terms of sprint five, the plan is to implement the issues moved from sprint f
 The player character will sit on the backburner during sprint five. Unless quick changes or implementations are needed, the zombie AI and character are a higher priority. 
 
 ### Lighting / Landscape ####
-Due to simplicity when developing the game, we left the game in a day-time setting. For sprint five, this will change to nighttime, giving creepier feel to the game. Another feature to be added is the appearance that the player is using a flashlight to navigate the nightly landscape, giving another creepy edge to the game. Aside from the lighting, there are a few basic landscape needs, including making the water swimmable, and continuing rendering optimization. 
+Due to simplicity when developing the game, we left the game in a daytime setting. For sprint five, this will change to nighttime, giving creepier feel to the game. Another feature to be added is the appearance that the player is using a flashlight to navigate the nightly landscape, giving another creepy edge to the game. Aside from the lighting, there are a few basic landscape needs, including making the water swimmable, and continuing rendering optimization. 
 
 ## Update of Burn Down Chart ##
 ### Summary ###
@@ -70,3 +70,4 @@ Below is the documentation for the changes made to the burndown chart for Sprint
 
 ## Conclusion ##
 Sprint four was our best sprint to date. With the world seemingly falling apart, we were able to hit most of our projected progress and really build upon our game. Sprint five will bring to light potential issues as we continue to implement more complex features and implementations, but our goals are set and because of the way sprint five is structured, we should achieve our goals (and then some, hopefully).
+ 
