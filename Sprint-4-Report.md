@@ -48,7 +48,7 @@ Due to simplicity when developing the game, we left the game in a day-time setti
 ### Summary ###
 Below is a screen capture of our burndown chart.
 
-![](https://github.com/hendrash/zombie-survival/blob/master/Sprint3_burndown.png)
+![](https://github.com/hendrash/zombie-survival/blob/master/sprint4_burndown.png)
 _Figure 1, Sprint 4 Burndown Chart_
 
 Sprint four produced …. TODO
