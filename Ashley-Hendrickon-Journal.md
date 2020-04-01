@@ -74,4 +74,6 @@ I also went and touched up some of the land beneath buildings
 #### 3/23/2020
 Work on sprint report (2 hour)
 
-# Total 52 Hours
+#### 4/1/2020
+Change day to night with enough light to see things (4.5 hours)
+# Total 56.5 Hours
