@@ -8,6 +8,7 @@
 - [Sprint 2 Presentation](https://github.com/hendrash/zombie-survival/wiki/Sprint-2-Presentation)
 - [Sprint 3 Report](https://github.com/hendrash/zombie-survival/wiki/Sprint-3-Report)
 - [Sprint 4 Report](https://github.com/hendrash/zombie-survival/wiki/Sprint-4-Report)
+- [Sprint 5 Presentation](https://docs.google.com/presentation/d/11pWxXe6Bras5fPRRFNFL4kLNseg7nRg05S-s1Kcuy5k/edit?usp=sharing)
 
 ### Journals ###
 - [Blake Lapum](https://github.com/hendrash/zombie-survival/wiki/Blake-Lapum-Journal)
