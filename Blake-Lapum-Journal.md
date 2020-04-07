@@ -64,7 +64,16 @@ Finally got the Unreal editor to work; turns out, I was not being "patient" enou
 ### 3/11/2020 (3.0 Hours) ###
 Worked on using different weapons with the player character. HEAVILY improved the player character by importing a new asset package that included a player character with new weapons and animations for using said weapons [(free this month on the UE4 marketplace)](https://www.unrealengine.com/marketplace/en-US/product/fps-assault-pack)
 
-### 3/23/2020 (9 Hours) ###
+### 3/23/2020 (9.0 Hours) ###
 Worked on the implementation of the new player character (shooting, reloading logic, weapon pickup / drop, etcetera) and added animations and sounds to better the game experience. Also proof read and finished the report for sprint four. 
 
-## **Total: 72.5 Hours**
+### 4/2/2020 (2.0 Hours) ###
+Research how to implement zombie waves through spawn system, ask questions to system admin.
+
+### 4/6/2020 (8.0 Hours) ###
+Implemented zombie waves, remove secondary weapon due to animation / complications, improved ammo / health pickup system, started presentation, demo. 
+
+### 4/7/2020 (2.0 Hours) ###
+Finishing commits to the sprint, finished report and demo.
+
+## **Total: 84.5 Hours**
