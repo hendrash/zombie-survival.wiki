@@ -76,4 +76,17 @@ Work on sprint report (2 hour)
 
 #### 4/1/2020
 Change day to night with enough light to see things (4.5 hours)
-# Total 56.5 Hours
+
+#### 4/1/2020 (2 hour)
+Presentation 
+
+#### 4/03/2020 (1 hour)
+Add some more foliage
+
+#### 4/10/2020 (1 hour)
+Fix ocean flooring
+
+#### 4/13/2020 (4 hours)
+Added rain and fog also tried to build the project but it kept on failing so I tried to debug it However I couldn't find 
+the issue
+# Total 62.5 Hours
