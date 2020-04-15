@@ -11,7 +11,7 @@
 - [Sprint 5 Presentation](https://docs.google.com/presentation/d/11pWxXe6Bras5fPRRFNFL4kLNseg7nRg05S-s1Kcuy5k/edit?usp=sharing)
 - [Abstract](https://github.com/hendrash/zombie-survival/wiki/Abstract)
 - [Google Meet Presentation](https://github.com/hendrash/zombie-survival/wiki/Poster-Presentation-&-Demo)
-- [Lightning Talk & Slides](TODO)
+- [Lightning Talk & Slides](https://github.com/hendrash/zombie-survival/wiki/Lightning-Talk-&-Slides)
 - [Project Poster](TODO)
 - [Demonstration Video](TODO)
 - [Final Report](TODO)
