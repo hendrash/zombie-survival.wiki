@@ -12,7 +12,7 @@
 - [Abstract](https://github.com/hendrash/zombie-survival/wiki/Abstract)
 - [Google Meet Presentation](https://github.com/hendrash/zombie-survival/wiki/Poster-Presentation-&-Demo)
 - [Lightning Talk & Slides](https://github.com/hendrash/zombie-survival/wiki/Lightning-Talk-&-Slides)
-- [Project Poster](TODO)
+- [Project Poster](https://github.com/hendrash/zombie-survival/wiki/Project-Poster)
 - [Demonstration Video]
 - [Final Report]
 
