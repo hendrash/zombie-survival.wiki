@@ -76,4 +76,10 @@ Implemented zombie waves, remove secondary weapon due to animation / complicatio
 ### 4/7/2020 (2.0 Hours) ###
 Finishing commits to the sprint, finished report and demo.
 
-## **Total: 84.5 Hours**
+### 4/14/2020 (3.0 Hours) ###
+Started the poster, finished lightning slides. 
+
+### 4/15/2020 (4.0 Hours) ###
+Finished poster, video. Submitted. 
+
+## **Total: 91.5 Hours**
