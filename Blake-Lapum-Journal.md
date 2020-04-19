@@ -87,4 +87,8 @@ Finished poster, video. Submitted.
 * Main menu (1 Hour)
 * Save and Load game(4.5 Hours)
 
+### 4/19/2020 (x.x Hours) ###
+* Save & load game completed (2.0 Hours)
+* Zombie headshot logic, explosion animation (.5 Hours)
+
 ## **Total: 97.5 Hours**
