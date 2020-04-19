@@ -82,10 +82,9 @@ Started the poster, finished lightning slides.
 ### 4/15/2020 (4.0 Hours) ###
 Finished poster, video. Submitted. 
 
-### 4/18/2020 (x Hours) ###
+### 4/18/2020 (6.0 Hours) ###
 * Pause menu (.5 Hours)
 * Main menu (1 Hour)
-* Save and Load game(x)
-* Further UI design
+* Save and Load game(4.5 Hours)
 
-## **Total: 91.5 Hours**
+## **Total: 97.5 Hours**
