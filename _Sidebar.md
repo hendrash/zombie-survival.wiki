@@ -13,8 +13,8 @@
 - [Google Meet Presentation](https://github.com/hendrash/zombie-survival/wiki/Poster-Presentation-&-Demo)
 - [Lightning Talk & Slides](https://github.com/hendrash/zombie-survival/wiki/Lightning-Talk-&-Slides)
 - [Project Poster](https://github.com/hendrash/zombie-survival/wiki/Project-Poster)
-- [Demonstration Video]
-- [Final Report]
+- [Demonstration Video](https://github.com/hendrash/zombie-survival/wiki/Demonstration-Video)
+- [Final Report](https://github.com/hendrash/zombie-survival/wiki/Final-Report)
 
 ### Journals ###
 - [Blake Lapum](https://github.com/hendrash/zombie-survival/wiki/Blake-Lapum-Journal)
