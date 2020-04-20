@@ -89,10 +89,11 @@ Finished poster, video. Submitted.
 
 ### 4/19/2020 (5.5 Hours) ###
 * Save & load game completed (2.0 Hours)
+* Improved UI look (could still be better) (1.0 Hours)
 * Zombie headshot logic, explosion animation (.5 Hours)
 * Found large bug in random ammo/health spawning where some objects fall through the map, trying to fix (3.0 Hours)
 
 ### 4/20/2020 (x.x Hours) ###
 * Found a workaround to the bug for spawning ammo/health 
 
-## **Total: 103.0 Hours**
+## **Total: 104.0 Hours**
