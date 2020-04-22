@@ -1,1 +1,1 @@
-To view or download the video, go [here]
+To view or download the video, go [here](https://drive.google.com/a/mail.gvsu.edu/file/d/14z6YIqJHAuUQIGKOe21PMcXMcJlJIGB0/view?usp=sharing)
