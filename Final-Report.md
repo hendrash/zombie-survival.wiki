@@ -185,7 +185,7 @@ The project, in general, forced us to grow as a group and professionals. We were
 
 
 # Team Reflection #
-Because it was just the two of us working on the project, communication was extremely proficient. It was easy to get a hold of one another and we knew our responsibilities, but were not afraid to ask each other for help. It was key that we separated work as much as possible; I took on the bulk of the game logic, spawn system (both zombie & random supply spawning), Blueprint design while Ashley wrestled the creation of the landscape and feel of the game.
+Because it was just the two of us working on the project, communication was extremely proficient. It was easy to get a hold of one another and we knew our responsibilities, but were not afraid to ask each other for help. It was key that we separated work as much as possible; Blake took on the bulk of the game logic, spawn system (both zombie & random supply spawning), Blueprint design, and character design while Ashley wrestled the creation of the landscape and feel of the game.
 
 Each sprint had lofty goals. Because we were our own guides in a domain neither of us had experience in, we oftentimes bit off more than we could chew. What we thought would be simple tasks would often time turn into hours of work. Through these struggles, however, we learned the most; we learned that we could lean on more than just ourselves for support.
 
