@@ -6,9 +6,10 @@ The Unreal Engine is one of the most powerful and most popular gaming engines in
 Team zombie created a first person shooter zombie game with the Unreal Engine. Titled “Zombie Survival”, the desktop game is a creation of the Unreal Editor using Blueprint classes to build logical, visual code to achieve the game's functionality. The assets used throughout the project were imported free of cost from various sources, including the Unreal Marketplace and [Mixamo](mixamo.com). The game takes place in a post-apocalyptic landscape covered with factory buildings, trees, and other various forms of foliage. The purpose of the Zombie Survival is to survive; roam the map to search for health and ammo and take out as many zombies as you can. 
 
 # Introduction #
-// TODO: IMAGE HERE
+![](https://github.com/hendrash/zombie-survival/blob/master/GamePreview.png)
+_Figure 1: Game preview screenshot_
 
-_Image you are a worker at a remote manufacturing plant and the company you work for does testing with new chemical substances. Your company fails to properly dispose of these chemical substances and as a result they start to pollute the surrounding environment. This goes on for sometime until it starts to reach the water and before long, the water turns slightly red, life starts to die, the employees become infected with a mutated bacteria and turn into zombies. Luckily, you had an immunity to the bacteria. You wake up in an old out-building a bloody mess and the only thing laying next to you is an AK-47. With the zombies smelling your waking breath and growing a taste for your flesh, your new job is to try to kill as many as possible._
+_Imagine you are a worker at a remote manufacturing plant and the company you work for does testing with new chemical substances. Your company fails to properly dispose of these chemical substances and as a result they start to pollute the surrounding environment. This goes on for sometime until it starts to reach the water and before long, the water turns slightly red, life starts to die, the employees become infected with a mutated bacteria and turn into zombies. Luckily, you had an immunity to the bacteria. You wake up in an old out-building a bloody mess and the only thing laying next to you is an AK-47. With the zombies smelling your waking breath and growing a taste for your flesh, your new job is to try to kill as many as possible._
 
 Upon opening "Zombie Survival", the user will be greeted with a main menu. On the main menu screen, the user can choose to _Enter Survival_, _About_, or _Exit_.
 
