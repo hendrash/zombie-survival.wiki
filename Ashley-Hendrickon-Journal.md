@@ -84,9 +84,18 @@ Presentation
 Add some more foliage
 
 #### 4/10/2020 (1 hour)
-Fix ocean flooring
+Fix river flooring
 
 #### 4/13/2020 (4 hours)
 Added rain and fog also tried to build the project but it kept on failing so I tried to debug it However I couldn't find 
 the issue
-# Total 62.5 Hours
+
+#### 4/19/2020 (1 hours)
+final touch ups  
+
+#### 4/20/2020(5 hours)
+Final report
+
+#### 4/21/2020(5 hours)
+trying to build the game to an executable debugging weird errors and null pointers 
+# Total 75.5 Hours
