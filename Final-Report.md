@@ -214,7 +214,7 @@ We ran into issues attempting to implement the player using multiple weapons; th
 Another key feature that could viablely be added in the future is multiplayer support; the same developer who created the spawn system has also created a multiple player spawn system that detects multiple player characters. Using the spawn system (though does cost money) would streamline creating multiplayer support in “Zombie Survival”.
 
 ### Database ###
-One feature that we wanted to implement but was on the backlog was a database. The database could be used to track high scores and give players motivation to beat the highest score and compete against one another.
+One feature that we wanted to implement was a database. The database could be used to track high scores and give players motivation to beat the highest score and compete against one another.
 
 ## Keys to Success ##
 Though the Grand Valley State University did not teach the domain, we feel as if the GVSU CIS department gave us the skills necessary to learn a new technology on the fly. Because we knew the general flow of how to design a system, we took this idea and were able to create a zombie game with the Unreal Engine. The ideas of using git and using agile programming methodologies were familiar from past experiences in both the work environment and the classroom environment. We were able to adapt to a difficult environment and stay motivated without a sponsor looking over our shoulder. Our biggest keys to success while working in a small team was communication; we learned that communicating every step of the way is pivotal. 
