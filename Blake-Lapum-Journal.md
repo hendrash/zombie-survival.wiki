@@ -101,4 +101,9 @@ Finished poster, video. Submitted.
 * Starting & finishing final report compilation
 * Presentation planning, communication wish Ashley
 
-## **Total: 113.0 Hours**
+### 4/22/2020 (4.0 Hours) ###
+* Made final changes 
+* Attempted to build a portable executable but ran into low-storage issues
+* Created & finalized demo video
+
+## **Total: 117.0 Hours**
