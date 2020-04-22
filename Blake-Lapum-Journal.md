@@ -93,7 +93,12 @@ Finished poster, video. Submitted.
 * Zombie headshot logic, explosion animation (.5 Hours)
 * Found large bug in random ammo/health spawning where some objects fall through the map, trying to fix (3.0 Hours)
 
-### 4/20/2020 (x.x Hours) ###
+### 4/20/2020 (2.0 Hours) ###
 * Found a workaround to the bug for spawning ammo/health 
+* Finishing touches (debug modes off, etcetera)
 
-## **Total: 104.0 Hours**
+### 4/21/2020 (7.0 Hours) ###
+* Starting & finishing final report compilation
+* Presentation planning, communication wish Ashley
+
+## **Total: 113.0 Hours**
